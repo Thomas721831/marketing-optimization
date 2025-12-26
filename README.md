@@ -1,5 +1,3 @@
-# Marketing Optimization
+# marketing-optimization
 
-AI-driven marketing optimization project.
-
-Week 1: data pipeline (ingestion, cleaning, feature engineering) in Python.
+AI-driven marketing optimization project
